@@ -13,7 +13,8 @@ keys() {
 
 install_sample
 ensure_landscape
-# The emulator shows a keyboard on the screen although a real one is connected, so this turns all of them off.
+# The emulator shows Gboard although a real keyboard is connected, so this takes it away.
+adb shell pm disable-user --user 0 com.google.android.inputmethod.latin
 for method in $(adb shell ime list -s | tr -d '\r'); do
   adb shell ime disable "$method"
 done
