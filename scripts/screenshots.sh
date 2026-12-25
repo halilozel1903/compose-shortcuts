@@ -13,8 +13,10 @@ keys() {
 
 install_sample
 ensure_landscape
-# Without this, the emulator shows the keyboard on the screen although a real one is connected.
-adb shell settings put secure show_ime_with_hard_keyboard 0
+# The emulator shows a keyboard on the screen although a real one is connected, so this turns all of them off.
+for method in $(adb shell ime list -s | tr -d '\r'); do
+  adb shell ime disable "$method"
+done
 
 set_night_mode light
 fresh_launch
