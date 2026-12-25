@@ -13,10 +13,10 @@ keys() {
 
 install_sample
 ensure_landscape
-# The emulator shows Gboard although a real keyboard is connected, so this takes it away.
-adb shell pm disable-user --user 0 com.google.android.inputmethod.latin
+# The emulator shows a keyboard on the screen although a real one is connected, so this takes them away, together with
+# the voice input that would come up in their place.
 for method in $(adb shell ime list -s | tr -d '\r'); do
-  adb shell ime disable "$method"
+  adb shell pm disable-user --user 0 "${method%%/*}"
 done
 
 set_night_mode light
