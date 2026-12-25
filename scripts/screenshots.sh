@@ -13,6 +13,8 @@ keys() {
 
 install_sample
 ensure_landscape
+# Without this, the emulator shows the keyboard on the screen although a real one is connected.
+adb shell settings put secure show_ime_with_hard_keyboard 0
 
 set_night_mode light
 fresh_launch
