@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="compose-shortcuts: a keyboard with the Ctrl, S, G and A keys highlighted">
+  <rect width="1280" height="480" fill="#F1F0E6"/>
+  <text x="72" y="236" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="50" font-weight="700" fill="#1D211C">compose-shortcuts</text>
+  <text x="72" y="300" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="25" fill="#565E55">Keyboard shortcuts for tablets,</text>
+  <text x="72" y="336" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="25" fill="#565E55">desktop windows and ChromeOS</text>
+  <rect x="628" y="52" width="596" height="376" rx="34" fill="#DDE3D6"/>
+  <rect x="656" y="80" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="659" y="82" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="693.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">Q</text>
+  <rect x="740" y="80" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="743" y="82" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="777.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">W</text>
+  <rect x="824" y="80" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="827" y="82" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="861.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">E</text>
+  <rect x="908" y="80" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="911" y="82" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="945.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">R</text>
+  <rect x="992" y="80" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="995" y="82" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="1029.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">T</text>
+  <rect x="1076" y="80" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="1079" y="82" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="1113.0" y="128.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">Y</text>
+  <rect x="684" y="164" width="74" height="83" rx="16" fill="#C48A21"/><rect x="687" y="166" width="68" height="74" rx="14" fill="#F2B84B"/>
+  <text x="721.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#3A2A05">A</text>
+  <rect x="768" y="164" width="74" height="83" rx="16" fill="#1B4632"/><rect x="771" y="166" width="68" height="74" rx="14" fill="#2F6B4F"/>
+  <text x="805.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#FFFFFF">S</text>
+  <rect x="852" y="164" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="855" y="166" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="889.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">D</text>
+  <rect x="936" y="164" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="939" y="166" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="973.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">F</text>
+  <rect x="1020" y="164" width="74" height="83" rx="16" fill="#C48A21"/><rect x="1023" y="166" width="68" height="74" rx="14" fill="#F2B84B"/>
+  <text x="1057.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#3A2A05">G</text>
+  <rect x="1104" y="164" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="1107" y="166" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="1141.0" y="212.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">H</text>
+  <rect x="656" y="248" width="116" height="83" rx="16" fill="#C9CDC1"/><rect x="659" y="250" width="110" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="714.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">Shift</text>
+  <rect x="782" y="248" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="785" y="250" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="819.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">Z</text>
+  <rect x="866" y="248" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="869" y="250" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="903.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">X</text>
+  <rect x="950" y="248" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="953" y="250" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="987.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">C</text>
+  <rect x="1034" y="248" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="1037" y="250" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="1071.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">V</text>
+  <rect x="1118" y="248" width="74" height="83" rx="16" fill="#C9CDC1"/><rect x="1121" y="250" width="68" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="1155.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">B</text>
+  <rect x="656" y="332" width="116" height="83" rx="16" fill="#1B4632"/><rect x="659" y="334" width="110" height="74" rx="14" fill="#2F6B4F"/>
+  <text x="714.0" y="380.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#FFFFFF">Ctrl</text>
+  <rect x="782" y="332" width="82" height="83" rx="16" fill="#C9CDC1"/><rect x="785" y="334" width="76" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="823.0" y="380.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C">Alt</text>
+  <rect x="874" y="332" width="330" height="83" rx="16" fill="#C9CDC1"/><rect x="877" y="334" width="324" height="74" rx="14" fill="#FFFFFF"/>
+  <text x="1039.0" y="380.0" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#1D211C"></text>
+</svg>
